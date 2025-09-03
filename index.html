@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>幻境寻踪</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>幻境寻踪</h1>
+        <div class="controls">
+            <label for="mazeSize">迷宫大小: <span id="sizeValue">10</span>x<span id="sizeValue2">10</span></label>
+            <input type="range" id="mazeSize" min="5" max="30" value="10">
+            
+            <label for="animationSpeed">动画速度: <span id="speedValue">50</span>ms</label>
+            <input type="range" id="animationSpeed" min="10" max="500" value="50">
+            
+            <button id="generateBtn">生成迷宫</button>
+            <button id="solveBtn" disabled>求解迷宫</button>
+            <button id="undoBtn" disabled>撤销</button>
+        </div>
+        <div class="instructions">
+            <p>点击生成迷宫，然后点击"求解迷宫"自动求解，或通过点击迷宫单元格手动解谜。</p>
+        </div>
+        <canvas id="mazeCanvas" width="500" height="500"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
